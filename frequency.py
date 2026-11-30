@@ -1,5 +1,5 @@
-import numpy as np  # Supplies arrays and math functions for processing the example signals.
-import matplotlib.pyplot as plt  # Draws the signals and their frequency plots.
+import numpy as np  
+import matplotlib.pyplot as plt 
 from scipy.signal import butter, filtfilt, hilbert  # Filters vibration and helps extract its repeating envelope.
 
 # Create the same sample healthy and faulty signals used in the earlier example.
